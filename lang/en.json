@@ -1,0 +1,7 @@
+{
+  "GLOBALVISION.Legend": "Global Vision",
+  "GLOBALVISION.Enabled": "Limit vision",
+  "GLOBALVISION.EnabledHint": "Apply a maximum vision radius to every token in the scene, regardless of the vision configured on each token.",
+  "GLOBALVISION.Range": "Maximum vision range",
+  "GLOBALVISION.RangeHint": "No token will see beyond this distance. Tokens with a shorter range keep their own."
+}

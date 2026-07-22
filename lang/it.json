@@ -1,0 +1,7 @@
+{
+  "GLOBALVISION.Legend": "Global Vision",
+  "GLOBALVISION.Enabled": "Limita la vista",
+  "GLOBALVISION.EnabledHint": "Applica un raggio visivo massimo a tutti i token della scena, indipendentemente dalla vista impostata sul singolo token.",
+  "GLOBALVISION.Range": "Raggio visivo massimo",
+  "GLOBALVISION.RangeHint": "Nessun token vedra oltre questa distanza. I token con una vista gia inferiore mantengono la propria."
+}

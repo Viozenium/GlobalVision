@@ -1,0 +1,42 @@
+# --- Sistema operativo ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Tooling Node (prettier, eslint, script di release) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.eslintcache
+.npm/
+
+# --- Artefatti di build e release ---
+# Lo zip del modulo va allegato alla release di GitHub, non versionato.
+dist/
+build/
+*.zip
+*.tgz
+
+# --- Segreti ---
+# Token per la pubblicazione sul package registry di Foundry.
+.env
+.env.*
+!.env.example
+
+# --- Dati locali di Foundry ---
+# Utile se per comodita' tieni una copia della user data dentro al repo.
+Data/
+Logs/
+Config/
